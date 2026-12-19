@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/photo.png" width="112" alt="Arifin Son" />
+<img src="assets/fiinson.png" width="112" alt="Arifin Son" />
 
 <h1>Arifin Son "Fiin"</h1>
 
